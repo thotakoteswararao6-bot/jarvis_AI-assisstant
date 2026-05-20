@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run "py -3.11 C:\jarvis\jarvis.py", 0, False
